@@ -8,7 +8,7 @@ version = "1.0"
 description = "Service banner and version probe — multi-threaded banner grabbing with active service probing, SSL/TLS fingerprinting, CIDR target expansion, product/version fingerprinting with CVE hints, a GUI with live progress, and CSV/JSON/TXT/HTML export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["banner", "service", "fingerprint", "recon", "ssl", "tls", "owlsec"]
 classifiers = [
