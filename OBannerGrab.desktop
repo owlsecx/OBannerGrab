@@ -2,7 +2,7 @@
 Type=Application
 Version=1.0
 Name=OBannerGrab
-Comment=OBannerGrab v1.0 — Multi-threaded service banner & version probe with SSL/TLS and CVE hints.
+Comment=OBannerGrab v2.0.0 — Multi-threaded service banner & version probe with TLS certificate checks, CVE hints and scan comparison.
 Exec=x-terminal-emulator -e bash -c "/usr/bin/OBannerGrab; echo; read -n1 -s -p 'Press any key to close...'"
 Icon=/usr/share/icons/Owl.png
 Terminal=false
